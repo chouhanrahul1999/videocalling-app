@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Make video fill the screen in fullscreen mode */
+video:fullscreen {
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: cover !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  background: black !important;
+}
+
+
